@@ -1,4 +1,6 @@
 BEGIN {
+    # 2025, day 2, part 1
+    # https://adventofcode.com/2025/day/2
     FS="-"
     RS=","
 }
